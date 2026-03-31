@@ -1,0 +1,28 @@
+PROJE ADI: Yapay Zeka ile Kalp Hastalığı Risk Analizi ve Teşhis Destek Sistemi
+
+UYGULAMA LİNKİ (Hugging Face):https://huggingface.co/spaces/zeynepptkn/Heart-Disease-Predictor 
+
+PROJE ÖZETİ: Bu çalışma, bireylerin klinik ve demografik verilerini (yaş, kolesterol, kan basıncı, EKG sonuçları vb.) analiz ederek kalp hastalığı riskini önceden tahmin etmek amacıyla geliştirilmiştir. UCI Machine Learning Repository üzerinden alınan "Heart Disease" veri seti kullanılarak; göğüs ağrısı tipleri, maksimum kalp atış hızı ve damar tıkanıklığı gibi kritik faktörlerin hastalık üzerindeki etkisi incelenmiştir. Proje, erken teşhis süreçlerinde doktorlara yardımcı olabilecek dijital bir karar destek mekanizması sunar.
+
+KULLANILAN MODELLER:
+
+    Decision Tree (Karar Ağacı) Classifier: Model karşılaştırmaları sonucunda en yüksek doğruluğu veren algoritmalardan biri olarak seçilmiştir. Verideki karmaşık tıbbi kuralları dallara ayırarak anlaşılır ve hızlı tahminler üretir.
+
+    Veri Ön İşleme (Preprocessing):
+
+        Standard Scaling: Farklı birimlerdeki (yaş, kolesterol, tansiyon) veriler, modelin tüm değişkenlere eşit ağırlık vermesi için standartlaştırılmıştır.
+        Feature Alignment: Uygulama (App) ve eğitim verisi arasındaki sütun farkları (13 vs 16) giderilerek modelin canlı sistemdeki tutarlılığı artırılmıştır.
+
+ÖNEMLİ SONUÇLAR:
+    Model Başarısı: Karar Ağacı modeli, kalp hastalığı varlığını yüksek bir doğruluk skoru ile sınıflandırabilmektedir.
+    Kritik Bulgular: Analizler sonucunda thal (thalassemia durumu), ca (renkli floroskopi ile görülen büyük damar sayısı) ve cp (göğüs ağrısı tipi) değişkenlerinin kalp hastalığı riskini belirlemede en güçlü belirteçler olduğu kanıtlanmıştır.
+
+NOTLAR:
+
+    Arayüz: Streamlit kütüphanesi ile hazırlanan modern ve merkezi (centered) arayüz sayesinde, kullanıcılar klinik verilerini girerek risk durumlarını saniyeler içinde görebilmektedir.
+
+    Canlı Dağıtım: Eğitilen model joblib ile paketlenmiş, veri ölçekleyici (scaler) ile mühürlenmiş ve Hugging Face Spaces üzerinde  Heart-Disease-Predictor adıyla yayına alınmıştır.
+
+Hazırlayan: Zeynep Tekin
+
+Tarih: 24.03.2026
